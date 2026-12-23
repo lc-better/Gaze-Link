@@ -6,6 +6,18 @@ Gaze Link is an Android application for gaze-assisted communication, designed to
 
 Gaze control supports communication and is not intended for medical diagnosis. Camera placement, lighting around the eyes, glasses, posture, and device positioning can affect recognition. Important messages and automatically generated suggestions should be confirmed by the user or caregiver.
 
+## A Note from the Author
+
+This project began for my aunt.
+
+She had ALS (amyotrophic lateral sclerosis). As the disease progressed, she gradually lost control of her throat and voice, and could no longer say the words she wanted to say. I hoped that with a front camera and gaze tracking, she could still be heard — even if it was only one simple reply.
+
+This month, my aunt passed away. At her funeral I kept thinking about how much I regretted not finishing this app sooner. If it had been built earlier and made more complete, perhaps she could have expressed herself more clearly in the last stretch of her life.
+
+I cannot go back in time, so I will keep this project going. May she suffer no more.
+
+If you or someone in your family is facing a similar situation, I hope this project can be of some help. Feedback, trial use, and contributions are all welcome.
+
 ## Current version
 
 - App version: 2.10 (`versionCode` 12)
